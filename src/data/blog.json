@@ -872,7 +872,7 @@
     {
       "id": 6,
       "slug": "how-bitsopay-simplifies-upi-payments-with-qr-codes-and-payment-links",
-      "featured": true,
+      "featured": false,
       "img": "/images/bitsopay.png",
       "tag": "FinTech & Technology",
       "date": "Nov 17, 2026",
@@ -1080,6 +1080,900 @@
           }
         ]
       }
+    },
+
+    {
+      "id": 7,
+      "slug": "building-collision-guard-ai-powered-satellite-collision-prediction-and-monitoring-system",
+      "featured": false,
+      "img": "/images/collision_guard.png",
+      "tag": "Space Technology & AI",
+      "date": "Dec 30, 2026",
+      "readTime": "11 min read",
+      "title": "Building Collision Guard: An AI-Powered Satellite Collision Prediction and Monitoring System",
+      "desc": "As the number of satellites and orbital objects continues to grow, monitoring space traffic and identifying potential collision risks have become increasingly important. Collision Guard is an AI-powered satellite collision prediction and monitoring project that combines orbital data, satellite tracking, numerical propagation, and machine learning to explore intelligent space situational awareness and collision-risk assessment.",
+      "body": {
+        "heroImg": "/images/collision_guard.png",
+        "blocks": [
+          {
+            "type": "heading",
+            "html": "The growing challenge of satellite collision monitoring"
+          },
+          {
+            "type": "paragraph",
+            "html": "Space has become an increasingly important environment for communication, navigation, Earth observation, scientific research, and technological development. Thousands of active satellites operate around Earth, alongside inactive spacecraft, rocket bodies, and fragments of orbital debris. As orbital activity increases, understanding the movement of these objects and identifying potential collision risks becomes a major challenge."
+          },
+          {
+            "type": "paragraph",
+            "html": "A collision between orbital objects can generate additional debris, potentially creating further hazards for operational satellites. Even relatively small fragments can pose risks because of their high orbital velocities. Monitoring these objects requires continuous access to orbital information, trajectory analysis, conjunction assessment, and reliable decision-support systems."
+          },
+          {
+            "type": "blockquote",
+            "html": "Protecting satellites is not only about reaching orbit. It is also about understanding, monitoring, and managing the environment in which they operate."
+          },
+          {
+            "type": "heading",
+            "html": "Introducing Collision Guard"
+          },
+          {
+            "type": "paragraph",
+            "html": "Collision Guard is an AI-powered satellite collision prediction and monitoring system developed to explore how artificial intelligence, orbital mechanics, and real-time space data can work together to support space situational awareness."
+          },
+          {
+            "type": "paragraph",
+            "html": "The project focuses on monitoring satellite orbital information, tracking relevant space objects, analysing orbital trajectories, identifying potential close approaches, and exploring machine-learning-based collision-risk assessment."
+          },
+          {
+            "type": "paragraph",
+            "html": "The main objective is to develop a unified platform where orbital information and analytical results can be accessed through an interactive interface. Instead of treating satellite tracking, orbital calculations, and risk assessment as separate activities, Collision Guard brings these elements together within a single software environment."
+          },
+          {
+            "type": "paragraph",
+            "html": "The project is designed as a research and engineering prototype for satellite monitoring and collision-risk decision support, with future development opportunities involving more advanced predictive models and orbital manoeuvre analysis."
+          },
+          {
+            "type": "heading",
+            "html": "Why artificial intelligence matters in space situational awareness"
+          },
+          {
+            "type": "paragraph",
+            "html": "Traditional orbital analysis relies on mathematical models, observational data, and numerical propagation techniques to estimate the future positions of space objects. These methods are essential for understanding orbital behaviour, but large-scale monitoring introduces additional challenges involving data processing, object tracking, uncertainty, and repeated risk evaluation."
+          },
+          {
+            "type": "paragraph",
+            "html": "Artificial intelligence and machine learning offer opportunities to analyse complex datasets, identify patterns, and support predictive decision-making. When combined with established orbital mechanics, machine learning can become part of a broader collision-monitoring architecture."
+          },
+          {
+            "type": "paragraph",
+            "html": "Collision Guard explores this combination by bringing together orbital propagation, satellite information, conjunction data, and an AI model within a common monitoring workflow."
+          },
+          {
+            "type": "list",
+            "items": [
+              "<strong>Orbital data analysis.</strong> Process satellite orbital information to understand object movement and orbital characteristics.",
+              "<strong>Trajectory monitoring.</strong> Use orbital propagation techniques to estimate satellite positions over time.",
+              "<strong>Conjunction assessment.</strong> Examine available close-approach information to identify potential orbital encounters.",
+              "<strong>Machine learning.</strong> Explore data-driven methods for analysing collision-related patterns and supporting risk assessment.",
+              "<strong>Decision support.</strong> Present analytical information that can assist further investigation of potential collision scenarios."
+            ]
+          },
+          {
+            "type": "heading",
+            "html": "Understanding the Collision Guard architecture"
+          },
+          {
+            "type": "paragraph",
+            "html": "Collision Guard follows a modular software architecture that separates the frontend interface, backend processing, orbital calculations, external data integration, and machine-learning components."
+          },
+          {
+            "type": "paragraph",
+            "html": "The frontend provides an interactive monitoring environment with satellite visualisation and information displays. The backend manages API requests, data processing, orbital calculations, and communication with external data providers."
+          },
+          {
+            "type": "paragraph",
+            "html": "Python and FastAPI provide the backend foundation, while the React-based frontend supports the user interface and interactive 3D visualisation. The architecture is designed to allow individual components to be maintained and developed independently."
+          },
+          {
+            "type": "list",
+            "items": [
+              "<strong>Frontend application.</strong> React-based interface for displaying satellite information, monitoring results, and interactive visualisations.",
+              "<strong>3D satellite visualisation.</strong> An interactive environment for understanding orbital objects and their spatial relationships.",
+              "<strong>Backend services.</strong> Python and FastAPI provide API endpoints and coordinate data-processing operations.",
+              "<strong>Orbital propagation.</strong> SGP4-based calculations support satellite position estimation using suitable orbital elements.",
+              "<strong>AI/ML component.</strong> A supervised regression model developed using Random Forest Regression and Histogram-Based Gradient Boosting candidates forms part of the research architecture for collision-related analysis.",
+              "<strong>Model persistence.</strong> The selected trained estimator can be saved using Joblib for subsequent application integration.",
+              "<strong>External data integration.</strong> Connectors provide access to relevant satellite catalogues, orbital information, and conjunction datasets."
+            ]
+          },
+          {
+            "type": "heading",
+            "html": "Collecting satellite and orbital information"
+          },
+          {
+            "type": "paragraph",
+            "html": "A collision-monitoring system depends on the quality and availability of its orbital information. Collision Guard explores the integration of publicly available space-data resources to support satellite monitoring and research."
+          },
+          {
+            "type": "paragraph",
+            "html": "CelesTrak provides General Perturbations orbital data and satellite catalogue information that can be used in orbital tracking workflows. Its data can support the identification of space objects and the propagation of their estimated orbital positions."
+          },
+          {
+            "type": "paragraph",
+            "html": "The project also considers SOCRATES conjunction information for examining reported close approaches between orbital objects. Additional sources, including NOAA Space Weather Prediction Center information and NASA's Near Earth Object Web Service, provide complementary space-environment and near-Earth-object context rather than direct substitutes for satellite conjunction data."
+          },
+          {
+            "type": "list",
+            "items": [
+              "<strong>CelesTrak GP data.</strong> Provides orbital element information for satellite position propagation.",
+              "<strong>CelesTrak SATCAT.</strong> Supplies satellite catalogue information for identifying and examining tracked objects.",
+              "<strong>SOCRATES.</strong> Provides conjunction information for studying potential close approaches.",
+              "<strong>NOAA SWPC.</strong> Offers space-weather information relevant to the broader space environment.",
+              "<strong>NASA NeoWs.</strong> Provides near-Earth-object information for complementary space monitoring research.",
+              "<strong>ESA historical datasets.</strong> Can support historical analysis and research experiments where suitable data is available."
+            ]
+          },
+          {
+            "type": "heading",
+            "html": "Satellite trajectory propagation using SGP4"
+          },
+          {
+            "type": "paragraph",
+            "html": "Understanding where a satellite may be located in the future is an important part of orbital monitoring. Collision Guard incorporates the SGP4 orbital propagation approach to estimate satellite positions using suitable Two-Line Element data."
+          },
+          {
+            "type": "paragraph",
+            "html": "SGP4 is an established mathematical propagation model used with TLE orbital elements. It calculates an estimated satellite position at a specified time, providing a foundation for examining orbital movement and comparing the estimated positions of different objects."
+          },
+          {
+            "type": "paragraph",
+            "html": "By propagating orbital information over selected time intervals, a monitoring application can examine how objects move and identify situations that require further conjunction analysis."
+          },
+          {
+            "type": "paragraph",
+            "html": "However, orbital predictions depend on the quality and age of the orbital elements, the propagation model, and the uncertainties associated with the available information. A calculated position should therefore be understood as an estimate rather than an exact future location."
+          },
+          {
+            "type": "blockquote",
+            "html": "Reliable collision analysis begins with reliable orbital information and a clear understanding of its uncertainty."
+          },
+          {
+            "type": "heading",
+            "html": "Conjunction monitoring and collision-risk assessment"
+          },
+          {
+            "type": "paragraph",
+            "html": "A conjunction occurs when two objects are predicted to pass relatively close to one another. Not every close approach results in a collision, but certain encounters may require additional analysis depending on their separation, orbital uncertainty, relative motion, and available assessment information."
+          },
+          {
+            "type": "paragraph",
+            "html": "Collision Guard explores the use of conjunction information to bring potentially important orbital encounters into a monitoring workflow. This includes examining available object information, predicted close approaches, and relevant orbital characteristics."
+          },
+          {
+            "type": "paragraph",
+            "html": "A complete collision-probability assessment requires more than identifying two objects that appear close together. It generally requires suitable uncertainty information, covariance data, relative-position analysis, and an appropriate probability-assessment method."
+          },
+          {
+            "type": "paragraph",
+            "html": "Public conjunction summaries do not necessarily expose every feature required by an advanced machine-learning model. In particular, the project's existing model expects a larger feature set than is available from the public summary information alone. Therefore, a live AI collision prediction should not be represented as validated when the required inputs are unavailable."
+          },
+          {
+            "type": "list",
+            "items": [
+              "<strong>Object identification.</strong> Identify the relevant orbital objects involved in a reported conjunction.",
+              "<strong>Orbital comparison.</strong> Examine available orbital information and estimated positions.",
+              "<strong>Close-approach analysis.</strong> Review reported encounter information and separation estimates.",
+              "<strong>Risk-related information.</strong> Consider the available parameters required for more detailed collision assessment.",
+              "<strong>Further evaluation.</strong> Identify cases that require additional analysis using validated orbital and uncertainty information."
+            ]
+          },
+          {
+            "type": "heading",
+            "html": "Exploring machine learning for collision-risk prediction"
+          },
+          {
+            "type": "paragraph",
+            "html": "One of the central research components of Collision Guard is the application of supervised machine learning to collision-risk assessment. The model-development workflow explores whether historical conjunction and orbital-related features can be used to learn patterns associated with collision-risk estimates."
+          },
+          {
+            "type": "paragraph",
+            "html": "The existing machine-learning workflow is based on structured data prepared from the ESA Collision Avoidance Challenge dataset. It uses a regression approach to estimate a logarithmic collision-risk target from the available input features."
+          },
+          {
+            "type": "paragraph",
+            "html": "The model development process evaluates two candidate algorithms: Random Forest Regression and Histogram-Based Gradient Boosting Regression. Both candidates are trained and compared rather than assuming that one algorithm will perform better in every situation."
+          },
+          {
+            "type": "heading",
+            "html": "Random Forest Regression"
+          },
+          {
+            "type": "paragraph",
+            "html": "Random Forest Regression is an ensemble learning algorithm that combines predictions from multiple decision trees. Each tree learns relationships between the input features and the target value, while the ensemble combines their outputs to produce a regression estimate."
+          },
+          {
+            "type": "paragraph",
+            "html": "In Collision Guard, the RandomForestRegressor candidate is configured with 200 estimators and a minimum of three samples per leaf. A SimpleImputer is included in its preprocessing workflow to handle missing feature values before model training and prediction."
+          },
+          {
+            "type": "list",
+            "items": [
+              "<strong>Algorithm:</strong> RandomForestRegressor.",
+              "<strong>Number of estimators:</strong> 200 decision trees.",
+              "<strong>Minimum samples per leaf:</strong> 3.",
+              "<strong>Preprocessing:</strong> SimpleImputer for missing-value handling.",
+              "<strong>Learning approach:</strong> Ensemble learning using multiple decision trees.",
+              "<strong>Purpose:</strong> Learn nonlinear relationships between structured input features and the collision-risk target."
+            ]
+          },
+          {
+            "type": "heading",
+            "html": "Histogram-Based Gradient Boosting Regression"
+          },
+          {
+            "type": "paragraph",
+            "html": "The second candidate is HistGradientBoostingRegressor, a gradient-boosting algorithm that builds an ensemble of decision trees sequentially. Each new tree contributes to reducing the remaining prediction error, allowing the model to learn complex relationships within structured numerical data."
+          },
+          {
+            "type": "paragraph",
+            "html": "The candidate is configured with a learning rate of 0.05 and a maximum of 300 boosting iterations. Histogram-based processing groups continuous feature values into bins, helping the algorithm work efficiently with structured datasets."
+          },
+          {
+            "type": "list",
+            "items": [
+              "<strong>Algorithm:</strong> HistGradientBoostingRegressor.",
+              "<strong>Learning rate:</strong> 0.05.",
+              "<strong>Maximum iterations:</strong> 300.",
+              "<strong>Learning approach:</strong> Sequential gradient boosting.",
+              "<strong>Purpose:</strong> Capture nonlinear feature relationships through iterative model improvement."
+            ]
+          },
+          {
+            "type": "heading",
+            "html": "The machine-learning training and evaluation workflow"
+          },
+          {
+            "type": "paragraph",
+            "html": "The model-development workflow follows a sequence of dataset preparation, feature preprocessing, candidate training, validation comparison, model selection, independent testing, and model persistence. This process provides a structured way to compare the two regression algorithms."
+          },
+          {
+            "type": "list",
+            "items": [
+              "<strong>Dataset preparation.</strong> Prepare structured ESA-format Collision Data Message (CDM) features and the corresponding logarithmic collision-risk target.",
+              "<strong>Feature preprocessing.</strong> Prepare the input features and apply the configured preprocessing workflow, including missing-value handling where required.",
+              "<strong>Candidate training.</strong> Train RandomForestRegressor and HistGradientBoostingRegressor using their respective configurations.",
+              "<strong>Validation comparison.</strong> Compare the candidate models using validation Mean Absolute Error (MAE).",
+              "<strong>Model selection.</strong> Select the candidate according to the validation comparison.",
+              "<strong>Independent testing.</strong> Evaluate the selected model using a separate test dataset to examine its performance on data not used for candidate selection.",
+              "<strong>Model persistence.</strong> Save the selected trained estimator using Joblib as collision_model.joblib for subsequent application integration."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "html": "Mean Absolute Error measures the average absolute difference between the predicted and reference target values. It is used in the validation process to compare the candidate regression models. The separate test dataset provides another evaluation stage after model selection."
+          },
+          {
+            "type": "paragraph",
+            "html": "The model predicts a logarithmic collision-risk target expressed on a log10 scale. Consequently, the model output should be interpreted in the context of that transformed target rather than automatically treated as a direct operational collision probability."
+          },
+          {
+            "type": "paragraph",
+            "html": "The training workflow is designed to select a candidate based on the validation comparison. The actual winning estimator and its validation and test metrics should be taken from the recorded notebook training results. They should not be assumed from the algorithm configurations alone."
+          },
+          {
+            "type": "heading",
+            "html": "Understanding the 103 model input features"
+          },
+          {
+            "type": "paragraph",
+            "html": "The existing model uses a structured feature representation based on ESA-format Collision Data Messages. Its configured input consists of 103 features intended to represent information relevant to conjunction and collision-risk assessment."
+          },
+          {
+            "type": "paragraph",
+            "html": "These structured inputs are important because machine-learning models depend on receiving data with the same feature definitions, ordering, units, and preprocessing expected during training. A model cannot reliably process arbitrary orbital information simply because it relates to the same satellite or conjunction."
+          },
+          {
+            "type": "paragraph",
+            "html": "A practical challenge is that publicly available conjunction summaries do not necessarily contain every field required by the complete model. SOCRATES summary information alone therefore cannot be assumed to provide all 103 inputs. A suitable feature-generation and data-validation pipeline is needed to prepare compatible model inputs."
+          },
+          {
+            "type": "paragraph",
+            "html": "Collision Guard also needs to account for incomplete inputs. If the available feature coverage does not meet the configured minimum threshold of 80%, the system can mark the assessment as UNASSESSED instead of presenting an insufficiently supported prediction as a reliable risk estimate."
+          },
+          {
+            "type": "heading",
+            "html": "From machine-learning output to decision support"
+          },
+          {
+            "type": "paragraph",
+            "html": "The trained regression model is intended to contribute an additional analytical signal to the Collision Guard monitoring workflow. Its output can be considered alongside orbital information, conjunction observations, and the availability and quality of the required input features."
+          },
+          {
+            "type": "paragraph",
+            "html": "This distinction is important because a machine-learning prediction is not, by itself, a complete operational collision assessment. Reliable collision evaluation also requires appropriate orbital information, uncertainty analysis, data-quality checks, and validated physical models."
+          },
+          {
+            "type": "blockquote",
+            "html": "Machine learning can support space situational awareness, but trustworthy decisions depend on data quality, validation, uncertainty, and engineering judgment."
+          },
+          {
+            "type": "paragraph",
+            "html": "The current model is a research-oriented regression component. Its predictions should not be interpreted as independently validated operational collision probabilities, and they must not be treated as commands for satellite manoeuvres."
+          },
+          {
+            "type": "heading",
+            "html": "The concept of intelligent orbital avoidance"
+          },
+          {
+            "type": "paragraph",
+            "html": "Detecting a potential collision is only one part of satellite safety. Another important research direction is understanding how a satellite could respond when a potentially hazardous conjunction is identified."
+          },
+          {
+            "type": "paragraph",
+            "html": "The original vision behind Collision Guard includes exploring small orbital adjustments that could help a satellite avoid a predicted encounter while considering its intended mission orbit. This involves a complex decision-making problem because an avoidance manoeuvre must account for orbital dynamics, fuel availability, mission objectives, operational constraints, and the possibility of creating new conjunctions."
+          },
+          {
+            "type": "paragraph",
+            "html": "A future decision-support module could investigate alternative manoeuvre scenarios through orbital simulation. These scenarios could be compared to understand their effects on predicted separation, orbital characteristics, and the satellite's subsequent trajectory."
+          },
+          {
+            "type": "paragraph",
+            "html": "The concept of returning to the intended orbit after an avoidance manoeuvre also requires careful trajectory planning. Any proposed manoeuvre would need further validation by qualified mission operators using authoritative tracking and spacecraft-specific information."
+          },
+          {
+            "type": "list",
+            "items": [
+              "<strong>Hazard identification.</strong> Identify a potentially concerning conjunction using suitable orbital information.",
+              "<strong>Scenario generation.</strong> Explore alternative hypothetical orbital adjustment scenarios.",
+              "<strong>Trajectory simulation.</strong> Examine how a proposed manoeuvre could change the predicted orbital path.",
+              "<strong>Mission constraint analysis.</strong> Consider fuel, orbital requirements, operational limitations, and secondary conjunction risks.",
+              "<strong>Decision support.</strong> Present the results for expert review rather than automatically issuing spacecraft control commands."
+            ]
+          },
+          {
+            "type": "heading",
+            "html": "Building a real-time satellite monitoring experience"
+          },
+          {
+            "type": "paragraph",
+            "html": "An important part of Collision Guard is bringing satellite information into an interactive monitoring interface. The project includes a GO LIVE workflow intended to retrieve current information from connected external data providers rather than relying exclusively on static demonstration data."
+          },
+          {
+            "type": "paragraph",
+            "html": "The monitoring experience is designed around the integration of frontend visualisation and backend data services. The backend handles requests to external orbital data sources, while the frontend presents the available information in an accessible interface."
+          },
+          {
+            "type": "paragraph",
+            "html": "Developing this functionality also introduces practical engineering challenges. External providers may experience request failures, network delays, unavailable endpoints, or changes in response formats. These situations need to be handled without presenting missing or simulated information as genuine live observations."
+          },
+          {
+            "type": "paragraph",
+            "html": "The deployment architecture separates the frontend hosted on Vercel from the Python backend hosted on Render. API configuration, service availability, request validation, and provider connectivity are important parts of making the complete system work reliably."
+          },
+          {
+            "type": "heading",
+            "html": "The engineering challenges behind Collision Guard"
+          },
+          {
+            "type": "paragraph",
+            "html": "Developing a satellite monitoring platform involves challenges that extend beyond implementing a machine-learning model. Orbital information must be collected, validated, processed, and presented consistently across several software components."
+          },
+          {
+            "type": "paragraph",
+            "html": "One challenge is external data availability. A backend endpoint may operate correctly while a particular external data provider is temporarily unavailable. Distinguishing application errors from upstream service failures is important for troubleshooting and maintaining trustworthy monitoring results."
+          },
+          {
+            "type": "paragraph",
+            "html": "Another challenge is connecting machine-learning models to real-world orbital datasets. Models require inputs with the same definitions, units, preprocessing, and feature structure used during training. Missing features cannot simply be replaced with arbitrary values without affecting prediction validity."
+          },
+          {
+            "type": "list",
+            "items": [
+              "<strong>Data reliability.</strong> Handle incomplete, outdated, invalid, or unavailable orbital information.",
+              "<strong>API integration.</strong> Maintain communication between backend services and external data providers.",
+              "<strong>Model compatibility.</strong> Ensure that the model receives the complete and correctly processed feature set.",
+              "<strong>Orbital uncertainty.</strong> Account for the limitations of orbital elements and estimated trajectories.",
+              "<strong>Deployment reliability.</strong> Maintain consistent communication between the frontend and backend environments.",
+              "<strong>Scientific validation.</strong> Evaluate analytical results before treating them as operationally meaningful."
+            ]
+          },
+          {
+            "type": "heading",
+            "html": "The importance of responsible AI in space technology"
+          },
+          {
+            "type": "paragraph",
+            "html": "Spacecraft collision avoidance is a safety-critical engineering activity. An incorrect prediction or an unsuitable manoeuvre recommendation could create additional risks rather than reduce them."
+          },
+          {
+            "type": "paragraph",
+            "html": "For this reason, Collision Guard is treated as a research and decision-support prototype. Its orbital calculations, AI model outputs, and hypothetical avoidance scenarios should be independently evaluated before they are considered suitable for operational use."
+          },
+          {
+            "type": "paragraph",
+            "html": "A responsible development approach requires transparent data sources, documented assumptions, reproducible experiments, appropriate uncertainty analysis, and clear distinctions between measured information, simulated scenarios, and model-generated results."
+          },
+          {
+            "type": "blockquote",
+            "html": "In space technology, an intelligent system must not only make predictions. It must also communicate the limitations and uncertainty behind those predictions."
+          },
+          {
+            "type": "heading",
+            "html": "What comes next for Collision Guard"
+          },
+          {
+            "type": "paragraph",
+            "html": "Collision Guard provides a foundation for further research into AI-assisted space situational awareness. Its future development can focus on strengthening orbital data integration, improving the conjunction-analysis workflow, and developing a validated connection between machine learning and live orbital information."
+          },
+          {
+            "type": "paragraph",
+            "html": "An important direction is building a complete feature-generation pipeline for the existing AI model. This would allow research into whether the model can produce meaningful predictions when supplied with appropriate and validated orbital information."
+          },
+          {
+            "type": "paragraph",
+            "html": "Further opportunities include more detailed uncertainty analysis, historical conjunction evaluation, improved 3D orbital visualisation, automated monitoring workflows, and simulation-based avoidance manoeuvre assessment."
+          },
+          {
+            "type": "list",
+            "items": [
+              "<strong>Advanced AI prediction.</strong> Develop and validate machine-learning approaches using suitable orbital datasets.",
+              "<strong>Improved conjunction analysis.</strong> Explore more detailed close-approach and collision-probability assessment.",
+              "<strong>Enhanced visualisation.</strong> Improve interactive satellite tracking and orbital scenario exploration.",
+              "<strong>Manoeuvre simulation.</strong> Investigate hypothetical avoidance and orbit-restoration scenarios.",
+              "<strong>Reliable live monitoring.</strong> Strengthen external data integration, backend reliability, and monitoring workflows.",
+              "<strong>Research collaboration.</strong> Explore opportunities to evaluate the system with relevant space-science and orbital-mechanics expertise."
+            ]
+          },
+          {
+            "type": "heading",
+            "html": "Final thoughts"
+          },
+          {
+            "type": "paragraph",
+            "html": "Collision Guard started with an important question: how can artificial intelligence and orbital mechanics work together to help monitor satellites and identify potential collision risks in an increasingly crowded space environment?"
+          },
+          {
+            "type": "paragraph",
+            "html": "The project brings together software engineering, Python, machine learning, satellite orbital data, SGP4 propagation, API integration, and interactive 3D visualisation. Its machine-learning workflow explores two regression approaches: Random Forest Regression and Histogram-Based Gradient Boosting Regression. The candidates are compared using validation Mean Absolute Error, followed by separate test evaluation of the selected model."
+          },
+          {
+            "type": "paragraph",
+            "html": "The model uses a structured set of 103 CDM-related input features and predicts a logarithmic collision-risk target. Connecting it to public live conjunction information requires a complete and validated feature-generation pipeline. This is an important distinction between developing a research model and establishing a reliable live prediction system."
+          },
+          {
+            "type": "paragraph",
+            "html": "Beyond the software itself, Collision Guard represents my interest in applying artificial intelligence to real-world challenges in the space sector. I believe that combining strong engineering foundations with scientific research and responsible AI development can create opportunities for more intelligent space-monitoring technologies."
+          },
+          {
+            "type": "paragraph",
+            "html": "The long-term vision is to continue developing Collision Guard into a more capable research platform for orbital monitoring, collision-risk assessment, and simulation-based avoidance decision support."
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "paragraph",
+            "html": "<em>Interested in AI-powered space technology and satellite safety? Explore Collision Guard and follow my journey as I continue developing intelligent systems for space situational awareness.</em>"
+          }
+        ]
+      }
+    },
+
+    {
+      "id": 8,
+      "slug": "building-alankara-events-and-bouquets-website",
+      "featured": false,
+      "img": "/images/Alankara_ Events_and_Bouquets.png",
+      "tag": "Web Development",
+      "date": "Dec 30, 2026",
+      "readTime": "7 min read",
+      "title": "Building Alankara: Creating a Digital Presence for Events & Bouquets",
+      "desc": "Alankara is a web development project focused on events and bouquets. This article explores the project concept, website development, deployment, and the experience of creating a dedicated online presence for the Alankara brand.",
+      "body": {
+        "heroImg": "/images/Alankara_ Events_and_Bouquets.png",
+        "blocks": [
+          {
+            "type": "heading",
+            "html": "The importance of a digital presence"
+          },
+          {
+            "type": "paragraph",
+            "html": "In today's digital environment, having an online presence is an important part of presenting a brand, communicating its identity, and making information accessible to visitors. Websites provide a dedicated space where a project or business can establish its identity and build a consistent digital experience."
+          },
+          {
+            "type": "paragraph",
+            "html": "This idea inspired the development of Alankara, a website project focused on the events and bouquets domain. The objective was to create a dedicated online presence for Alankara through a web-based platform."
+          },
+          {
+            "type": "blockquote",
+            "html": "A website is more than an online address. It is a digital space where a brand can communicate its identity and purpose."
+          },
+          {
+            "type": "heading",
+            "html": "Introducing Alankara"
+          },
+          {
+            "type": "paragraph",
+            "html": "Alankara is a web project centred around events and bouquets. It brings these two related areas together under a dedicated digital identity."
+          },
+          {
+            "type": "paragraph",
+            "html": "The project focuses on creating an online presence that represents the Alankara name and provides a foundation for its digital experience. Rather than treating the website as simply a development exercise, the project considers the importance of presenting a recognisable identity through a dedicated web platform."
+          },
+          {
+            "type": "paragraph",
+            "html": "The website is publicly deployed, and its source code is available through GitHub. This provides access to both the live project and its development repository."
+          },
+          {
+            "type": "heading",
+            "html": "The idea behind the project"
+          },
+          {
+            "type": "paragraph",
+            "html": "The events and bouquets domain offers an interesting opportunity for digital presentation. Both areas are connected to experiences, celebrations, visual presentation, and personal occasions."
+          },
+          {
+            "type": "paragraph",
+            "html": "A dedicated website can provide a central location for presenting a brand in this domain. It also creates a foundation for future improvements as the project's requirements and capabilities develop."
+          },
+          {
+            "type": "list",
+            "items": [
+              "<strong>Brand identity.</strong> Establish a dedicated digital identity for Alankara.",
+              "<strong>Online presence.</strong> Provide a public website for the project.",
+              "<strong>Domain focus.</strong> Connect the project with events and bouquets.",
+              "<strong>Future development.</strong> Maintain a foundation for further website improvements."
+            ]
+          },
+          {
+            "type": "heading",
+            "html": "Planning the website experience"
+          },
+          {
+            "type": "paragraph",
+            "html": "A website project begins with understanding its purpose and the identity it needs to communicate. For Alankara, the central concept is its association with events and bouquets."
+          },
+          {
+            "type": "paragraph",
+            "html": "The website serves as the project's digital destination. Its overall direction is based on representing the Alankara identity and providing a web-based experience that can be accessed through a public URL."
+          },
+          {
+            "type": "paragraph",
+            "html": "Planning also involves considering how the website can evolve over time. A project should be structured so that future design refinements and additional functionality can be introduced as requirements become clearer."
+          },
+          {
+            "type": "heading",
+            "html": "Developing the Alankara website"
+          },
+          {
+            "type": "paragraph",
+            "html": "The development phase focuses on turning the project concept into a working website. This includes organising the project source code, implementing the website, and preparing it for deployment."
+          },
+          {
+            "type": "paragraph",
+            "html": "The Alankara GitHub repository provides access to the project's source code and development history. Keeping the source code in a repository also makes it easier to maintain the project and continue development."
+          },
+          {
+            "type": "paragraph",
+            "html": "The development process is not limited to publishing an initial version. A website can continue to improve through refinements to its presentation, usability, content, and functionality."
+          },
+          {
+            "type": "heading",
+            "html": "Publishing the website with Vercel"
+          },
+          {
+            "type": "paragraph",
+            "html": "After development, making the website publicly accessible is an important step. Alankara is deployed through Vercel, providing a live website that visitors can access through its deployment URL."
+          },
+          {
+            "type": "paragraph",
+            "html": "The separation between the source repository and the deployed website provides two useful ways to explore the project. The live website represents the published experience, while GitHub provides access to the source code."
+          },
+          {
+            "type": "list",
+            "items": [
+              "<strong>Source repository.</strong> The GitHub repository contains the project source code.",
+              "<strong>Deployment platform.</strong> Vercel is used to publish the website.",
+              "<strong>Public access.</strong> The deployed website is available through its public URL.",
+              "<strong>Ongoing maintenance.</strong> The source repository provides a foundation for future development."
+            ]
+          },
+          {
+            "type": "heading",
+            "html": "The importance of maintainable web development"
+          },
+          {
+            "type": "paragraph",
+            "html": "Creating a website is only one part of the development process. Maintaining it over time is equally important. Project organisation, understandable source code, and a consistent development workflow help make future improvements easier."
+          },
+          {
+            "type": "paragraph",
+            "html": "Alankara provides an opportunity to continue developing a real web project while exploring how a digital identity can be represented through a dedicated website."
+          },
+          {
+            "type": "paragraph",
+            "html": "As requirements evolve, additional improvements can be considered without losing sight of the project's original purpose and identity."
+          },
+          {
+            "type": "heading",
+            "html": "Future possibilities"
+          },
+          {
+            "type": "paragraph",
+            "html": "Alankara can continue evolving as its requirements become clearer. Future development can focus on refining the website experience, strengthening its presentation, and introducing additional functionality that supports the project's events and bouquets domain."
+          },
+          {
+            "type": "list",
+            "items": [
+              "<strong>Website refinement.</strong> Continue improving the overall presentation and user experience.",
+              "<strong>Content development.</strong> Expand the information and content available through the website.",
+              "<strong>Feature expansion.</strong> Introduce additional capabilities based on actual project requirements.",
+              "<strong>Usability improvements.</strong> Evaluate the website experience and make improvements based on user feedback.",
+              "<strong>Ongoing maintenance.</strong> Continue maintaining and improving the deployed application."
+            ]
+          },
+          {
+            "type": "heading",
+            "html": "What I learned from building Alankara"
+          },
+          {
+            "type": "paragraph",
+            "html": "Working on Alankara provides practical experience in developing a dedicated website for a domain-specific project. It highlights the importance of connecting a project's purpose with its digital presentation."
+          },
+          {
+            "type": "paragraph",
+            "html": "The project also demonstrates the value of maintaining a source-code repository and publishing a live version of the application. Both are important parts of a complete web development workflow."
+          },
+          {
+            "type": "paragraph",
+            "html": "Beyond implementation, the experience reinforces the importance of planning for future improvements and treating website development as an ongoing process."
+          },
+          {
+            "type": "heading",
+            "html": "Final thoughts"
+          },
+          {
+            "type": "paragraph",
+            "html": "Alankara is a web development project focused on creating a dedicated online presence for events and bouquets. It brings together a project identity, a public website, and an accessible source-code repository."
+          },
+          {
+            "type": "paragraph",
+            "html": "The project represents my interest in building practical web applications and applying software development skills to different domains. It also provides a foundation for further development and continuous improvement."
+          },
+          {
+            "type": "paragraph",
+            "html": "I look forward to evolving Alankara with further refinements and capabilities as the project grows."
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "paragraph",
+            "html": "<em>Explore Alankara and its development repository to see the project online and follow its continued development.</em>"
+          }
+        ]
+      }
+    },
+
+    {
+      "id": 9,
+      "slug": "building-trio-oracle-online-learning-orbit",
+      "featured": false,
+      "img": "/images/trio.png",
+      "tag": "Web Development",
+      "date": "Dec 30, 2026",
+      "readTime": "8 min read",
+      "title": "Building TriO: Creating a Digital Learning Experience",
+      "desc": "TriO — Oracle Online | Learning Orbit is a web development project focused on creating a dedicated online presence for an educational platform. This article explores the project concept, website planning, development process, deployment, and the experience of building a digital learning platform.",
+      "body": {
+        "heroImg": "/images/trio.png",
+        "blocks": [
+          {
+            "type": "heading",
+            "html": "The importance of digital learning"
+          },
+          {
+            "type": "paragraph",
+            "html": "Digital technology has transformed the way people access educational information and explore learning opportunities. Websites and online platforms provide an accessible environment where educational content, resources, and learning experiences can be presented."
+          },
+          {
+            "type": "paragraph",
+            "html": "With this idea, I developed TriO — Oracle Online | Learning Orbit, a web development project focused on establishing a dedicated digital presence for a learning-oriented platform."
+          },
+          {
+            "type": "blockquote",
+            "html": "Learning has no boundaries when knowledge becomes accessible through technology."
+          },
+          {
+            "type": "heading",
+            "html": "Introducing TriO — Oracle Online | Learning Orbit"
+          },
+          {
+            "type": "paragraph",
+            "html": "TriO is an educational web project designed around the concept of online learning. The name represents a learning-oriented digital platform that aims to provide an online destination for exploring its educational identity and offerings."
+          },
+          {
+            "type": "paragraph",
+            "html": "The project focuses on building a dedicated website that represents the TriO identity and provides a foundation for its digital learning experience. It brings the project's concept into a web-based environment that visitors can access through a browser."
+          },
+          {
+            "type": "paragraph",
+            "html": "The website is publicly deployed, and its source code is maintained in a GitHub repository. This makes both the live project and its development source accessible."
+          },
+          {
+            "type": "heading",
+            "html": "The idea behind the project"
+          },
+          {
+            "type": "paragraph",
+            "html": "The idea behind TriO was to develop a dedicated online platform around education and digital learning. As online learning continues to grow, a website can serve as an important starting point for presenting an educational platform and communicating its identity."
+          },
+          {
+            "type": "paragraph",
+            "html": "Rather than treating the project as only a website development exercise, the objective was to establish a digital foundation that could support further improvements and learning-related capabilities in the future."
+          },
+          {
+            "type": "list",
+            "items": [
+              "<strong>Learning identity.</strong> Establish a recognizable digital identity for the TriO educational platform.",
+              "<strong>Online presence.</strong> Create a dedicated website that visitors can access publicly.",
+              "<strong>Digital accessibility.</strong> Present the platform through a browser-based experience.",
+              "<strong>Future development.</strong> Build a foundation that can support additional educational capabilities."
+            ]
+          },
+          {
+            "type": "heading",
+            "html": "Planning the website experience"
+          },
+          {
+            "type": "paragraph",
+            "html": "Planning was an important part of developing TriO. Before implementing the website, the project's purpose and educational identity needed to be considered. The overall direction was centred on creating a digital experience that communicates the platform's learning-oriented concept."
+          },
+          {
+            "type": "paragraph",
+            "html": "The website was approached as the main online destination for the project. Its presentation and structure needed to provide visitors with a clear introduction to the platform."
+          },
+          {
+            "type": "paragraph",
+            "html": "Another important consideration was future extensibility. Educational platforms can evolve as their content and requirements grow, so the project needed a foundation that could accommodate future refinements."
+          },
+          {
+            "type": "heading",
+            "html": "Developing the TriO website"
+          },
+          {
+            "type": "paragraph",
+            "html": "The development phase focused on transforming the project concept into a working website. This involved organising the project source code, implementing the website structure, and developing its digital presentation."
+          },
+          {
+            "type": "paragraph",
+            "html": "The website represents the TriO identity through a dedicated online platform. The development process also involved reviewing the implementation and refining the overall presentation."
+          },
+          {
+            "type": "paragraph",
+            "html": "The GitHub repository provides access to the source code and serves as the central location for maintaining the project. Using version control also provides a foundation for tracking development and introducing future improvements."
+          },
+          {
+            "type": "heading",
+            "html": "Creating a learning-oriented digital presence"
+          },
+          {
+            "type": "paragraph",
+            "html": "An educational website should communicate its purpose clearly and provide an accessible browsing experience. The overall direction of TriO is based on presenting an online learning identity through a dedicated web platform."
+          },
+          {
+            "type": "paragraph",
+            "html": "The project also highlights how web development can be applied to the education domain. A website can serve as the starting point for a larger digital learning experience as the project evolves."
+          },
+          {
+            "type": "list",
+            "items": [
+              "<strong>Educational identity.</strong> Represent the TriO platform through a dedicated website.",
+              "<strong>Digital presentation.</strong> Establish an online destination for the learning platform.",
+              "<strong>Accessibility.</strong> Make the website available through a public web address.",
+              "<strong>Scalability.</strong> Maintain a foundation for future improvements and capabilities."
+            ]
+          },
+          {
+            "type": "heading",
+            "html": "Publishing the website with Vercel"
+          },
+          {
+            "type": "paragraph",
+            "html": "After development, deploying the website was an important step in making TriO publicly accessible. The project is hosted on Vercel, providing a live website that visitors can explore through its deployment URL."
+          },
+          {
+            "type": "paragraph",
+            "html": "Deployment makes it possible to share the project beyond the local development environment. It also provides a public destination for presenting the website as part of a development portfolio."
+          },
+          {
+            "type": "paragraph",
+            "html": "The GitHub repository and the live deployment serve different purposes. GitHub provides access to the source code, while Vercel hosts the publicly accessible website."
+          },
+          {
+            "type": "list",
+            "items": [
+              "<strong>Source repository.</strong> GitHub maintains the TriO project source code.",
+              "<strong>Deployment platform.</strong> Vercel is used to publish the website.",
+              "<strong>Live accessibility.</strong> The website is available through its public deployment URL.",
+              "<strong>Project maintenance.</strong> The repository provides a foundation for ongoing development."
+            ]
+          },
+          {
+            "type": "heading",
+            "html": "The importance of maintainable web development"
+          },
+          {
+            "type": "paragraph",
+            "html": "Building a website is not limited to implementing an initial version. Maintaining the project, organising its source code, and planning for future improvements are equally important parts of web development."
+          },
+          {
+            "type": "paragraph",
+            "html": "TriO provides an opportunity to apply web development concepts to an educational domain while creating a foundation that can evolve with the project's requirements."
+          },
+          {
+            "type": "paragraph",
+            "html": "A maintainable development approach makes it easier to refine the website, improve its presentation, and introduce additional capabilities over time."
+          },
+          {
+            "type": "heading",
+            "html": "Future possibilities"
+          },
+          {
+            "type": "paragraph",
+            "html": "TriO has opportunities for further development as the platform evolves. Future improvements can focus on expanding its educational experience, refining the website, and introducing additional capabilities based on actual project requirements."
+          },
+          {
+            "type": "list",
+            "items": [
+              "<strong>Learning experience.</strong> Explore opportunities to improve the overall digital learning experience.",
+              "<strong>Educational content.</strong> Expand the educational information and resources presented through the platform.",
+              "<strong>Feature development.</strong> Introduce additional capabilities based on future requirements.",
+              "<strong>User experience.</strong> Continue refining the website's usability and presentation.",
+              "<strong>Ongoing maintenance.</strong> Maintain and improve the application as the project grows."
+            ]
+          },
+          {
+            "type": "heading",
+            "html": "What I learned from building TriO"
+          },
+          {
+            "type": "paragraph",
+            "html": "Developing TriO provided practical experience in building a website around an educational concept. It reinforced the importance of understanding a project's purpose before translating it into a digital experience."
+          },
+          {
+            "type": "paragraph",
+            "html": "The project also provided experience in organising source code, developing a web application, maintaining a GitHub repository, and deploying a website using Vercel."
+          },
+          {
+            "type": "paragraph",
+            "html": "Beyond the technical implementation, the experience highlighted the importance of planning for future development and treating a website as an evolving digital product rather than a one-time implementation."
+          },
+          {
+            "type": "heading",
+            "html": "Final thoughts"
+          },
+          {
+            "type": "paragraph",
+            "html": "TriO — Oracle Online | Learning Orbit is a web development project focused on establishing a digital presence for an educational platform. It brings together the project's learning-oriented identity, a publicly accessible website, and a source-code repository."
+          },
+          {
+            "type": "paragraph",
+            "html": "This project represents my interest in building practical web applications and applying software development skills to different domains, including education and digital learning."
+          },
+          {
+            "type": "paragraph",
+            "html": "I look forward to evolving TriO through further improvements, refinements, and additional learning-related capabilities as the project grows."
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "paragraph",
+            "html": "<em>Explore TriO — Oracle Online | Learning Orbit through its live website and GitHub repository to discover the project and follow its development.</em>"
+          }
+        ]
+      }
     }
+
   ]
 }
